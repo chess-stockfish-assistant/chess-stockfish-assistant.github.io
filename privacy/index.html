@@ -13,11 +13,11 @@
 </head>
 <body>
     <h1>Chess Assistant — Privacy Policy</h1>
-    <p><strong>Last updated: November 8, 2026</strong></p>
+    <p><strong>Last updated: November 26, 2026</strong></p>
 
     <h2>Overview</h2>
     <p>Chess Assistant is a chess and checkers study and analysis app for Android, listed on Google Play as Chess Stockfish Assistant.</p>
-    <p>Analysis is performed locally on your device. The app does not require an account, and any username you choose stays on your device.</p>
+    <p>Analysis is performed on your device. You can use the app without an account. You can type a greeting name or select a contact using Android’s contact picker, which reads the selected contact’s display name. The greeting name is stored on your device and is sent to the developer when you send a support chat message. The separate nickname you choose for the Daily challenge is sent with your result and appears in the public ranking.</p>
     <p>This policy explains what information may leave your device, how it is used, and the choices available to you.</p>
 
     <h2>Information We Collect</h2>
@@ -25,11 +25,15 @@
     <ul>
         <li>Free-tier usage information, such as a one-way hash of the app's Android identifier, an installation identifier, the number of analyses used, and the app version</li>
         <li>Usage and diagnostic statistics, such as app events, screens and options used, permission responses, purchase and subscription status, session information, app version, Android version, device model, language, and country</li>
-        <li>Whether supported chess or checkers apps are installed, to help decide which apps to support</li>
-        <li>Technical diagnostic reports, and a small image of the board area only when you enable this option, when a board cannot be read</li>
+        <li>Whether supported chess or checkers apps are installed, to help decide which apps to support. If you pick an app in "Other app", its package name (for example, <code>pinned:com.example.app</code>) is part of the usage events we receive</li>
+        <li>If you join the Daily challenge ranking: the nickname you choose (3 to 20 letters, digits, spaces, dots, underscores or hyphens), your solving time, and the moves you made in the day's puzzle (checked by the server when the result arrives, not stored). The nickname and time are stored with the pseudonymous device identifier so that one device has one line per day. The nickname and time are shown publicly in the ranking, so do not use your real name or anything you want to keep private. You can choose another nickname, or ask us to remove yours, by e-mail</li>
+        <li>Technical diagnostic reports, and a small image of the board area when a board cannot be read, and one sample of a board that was read successfully per session, to improve reading. Board images are on by default and can be turned off in the app's settings</li>
         <li>Purchase verification information, including the Google Play purchase token, when you buy or restore Premium</li>
+        <li>If you send a developer chat message, the text you enter, the e-mail address of the Google account on this device when you allow access, your greeting name, your device region and language, device model, Android version and app version. A random chat identifier connects messages from the same installation.</li>
+        <li>If you grant Android permission to access accounts and have a Google address available or select one in the account picker, the app sends that e-mail address when it opens or after you grant access. It is stored with the app’s pseudonymous device identifier so the developer can identify your support request, check a trial or verify a purchase. You can use the app and send a chat message without providing an address.</li>
     </ul>
-    <p>These records use a pseudonymous device identifier and are not linked to your name, email address, or Google account.</p>
+    <p>The app also downloads, on your device and directly from Google Play, the public page of a supported app that is not installed (for example, to show its icon in the app list). This request goes from your device to Google, not to our server, and Google handles it under its own privacy practices.</p>
+    <p>Usage and diagnostic records use a pseudonymous device identifier. The account e-mail, when you allow access, is stored with that identifier. The greeting name and chat profile are stored with the separate support conversation. The ranking nickname is stored with the Daily challenge result.</p>
     <p>We do not collect advertising data and do not track you across other apps or websites.</p>
 
     <h2>How We Use Information</h2>
@@ -38,17 +42,22 @@
 
     <h2>Permissions</h2>
     <p>Some features require Android permissions. You choose whether to enable them and can turn them off at any time in Android settings. Disabling a permission may prevent related features from working.</p>
+    <p>The app may ask Android to exclude it from battery optimization (the REQUEST_IGNORE_BATTERY_OPTIMIZATIONS permission), so the screen reading that keeps the overlay up to date is not stopped while another app is in front. This is a request you can refuse or revert in Android settings; it does not send any information to us.</p>
 
     <h2>Sharing</h2>
+    <p>The developer can read and answer your private support conversation. Our server sends the message text and translation languages to Google Translate to translate messages into Portuguese and replies into your language. The server uses Google Cloud Translation when configured. Otherwise it uses the public Google Translate endpoint and, if the request fails, MyMemory. The greeting name, account e-mail and device details stay on our server as chat profile fields. Information you type in a message is part of the text sent for translation. The chat shows the developer’s availability and last online time.</p>
     <p>We do not sell or share your information for advertising. Payments and purchase verification are handled through Google Play, and Google processes information under its own privacy practices. Our server is operated by the developer.</p>
 
     <h2>Retention</h2>
     <ul>
+        <li>Developer chat messages, translations and chat profile details are erased after 90 days without a new message in the conversation.</li>
         <li>Usage and diagnostic statistics: up to 90 days</li>
         <li>Diagnostic reports: up to 14 days</li>
         <li>Board images: up to 30 days</li>
         <li>Free-tier counter records: 30 days after the last activity</li>
-        <li>A limited anti-abuse record, such as a one-way device hash and dates, for up to 400 days</li>
+        <li>Account e-mail: kept with the device record and erased with it, 30 days after the device last uses the app, or sooner if you ask for deletion. It is not copied into the limited anti-abuse record described below</li>
+        <li>A limited anti-abuse record, such as a one-way device hash and dates (no e-mail), for up to 400 days</li>
+        <li>Daily challenge ranking files (nickname, time and the device identifier of each entry): 30 days, one file per day. Sooner removal of your nickname can be requested by e-mail</li>
         <li>Daily backups of the counter file: up to 7 days</li>
     </ul>
 
@@ -62,7 +71,9 @@
     <p>You can disable permissions, turn off board images, clear the app's data, uninstall the app, or request deletion of the data collected from your device.</p>
 
     <h2 id="data-deletion">Data Deletion</h2>
+    <p>You can request deletion of your developer chat in the conversation itself, so we can identify the conversation linked to your installation.</p>
     <p>To request deletion, send an email to <strong>joarlemafra@gmail.com</strong> with the subject "Data deletion request", your device model, and the approximate dates you used the app. We will delete the data and confirm by email.</p>
+    <p>We will also remove your nickname from the Daily challenge ranking files, within the retention period above, when you ask.</p>
     <p>The limited anti-abuse record described above may be kept for up to 400 days after the app last reports activity, to prevent repeated free trials.</p>
 
     <h2>Changes to This Policy</h2>

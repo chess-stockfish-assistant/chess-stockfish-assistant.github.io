@@ -1,0 +1,163 @@
+{
+  "release": "2.0",
+  "versionCode": 70,
+  "engines": [
+    {
+      "engine": "Stockfish 19",
+      "revision": "edb0d9db6731067ec50ce619ff372b463bc4dd5d",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/official-stockfish/Stockfish/tree/edb0d9db6731067ec50ce619ff372b463bc4dd5d",
+      "source": "packages/stockfish-edb0d9db6731.zip",
+      "size": 376115,
+      "sha256": "21a7c24a718d91163d514899c3a2875cc6fcd3b985293a90a9d5bc89db1ef822",
+      "binaries": {
+        "libstockfish.so": "e7c7d035a0b564a5be1eb62fdfa138f8cf91a49d79292ef8532b9ee2aaf9e1df",
+        "libstockfish_dotprod.so": "64579165cfcb67318244205e05f0c6174e99bae2b3a9dbbcc282dc5cd14eb084"
+      }
+    },
+    {
+      "engine": "Lc0 v0.32.1 (Maia)",
+      "revision": "fd71a2d921b689c5f479d3227c3806c8e272d9c5",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/LeelaChessZero/lc0/tree/fd71a2d921b689c5f479d3227c3806c8e272d9c5",
+      "source": "packages/maia-fd71a2d921b6.zip",
+      "size": 8051250,
+      "sha256": "75d47c7cb5784f1c993aff80cb38c58ee7f1d4594b7abaf958ea007a8171f56b",
+      "binaries": {
+        "liblc0.so": "20f77f13b350683d481f571271807bc9223e73c5be7c6ab1c065d913c36227ba"
+      }
+    },
+    {
+      "engine": "Rodent IV",
+      "revision": "e8d84c8c8c189a1cf4eb27c578fc573af3b916d2",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/nescitus/rodent-iv/tree/e8d84c8c8c189a1cf4eb27c578fc573af3b916d2",
+      "source": "packages/rodent-e8d84c8c8c18.zip",
+      "size": 150214,
+      "sha256": "56be48b87a3575c8d2eda6bb012fe3e7d536cf527e166ebd62b8895c5ff382de",
+      "binaries": {
+        "librodent.so": "a88f524e65515a0e48341869ee03ab24c0645ca60cab687daa2d6fc27fc863a9"
+      }
+    },
+    {
+      "engine": "Patricia 5.1",
+      "revision": "f1ee4273c6e6068bd6ec0d53ca91c1c391543f85",
+      "license": "MIT",
+      "upstream": "https://github.com/Adam-Kulju/Patricia/tree/f1ee4273c6e6068bd6ec0d53ca91c1c391543f85",
+      "source": "packages/patricia-f1ee4273c6e6.zip",
+      "size": 2854471,
+      "sha256": "b0e3deb83bab0af840bf55314abbaed4ac1d9784afd3915ccf1bc844c63febed",
+      "binaries": {
+        "libpatricia.so": "df805b8602f7c25c286b09b115cdcc95aa965ea023c566297ec4c32302e1a145"
+      }
+    },
+    {
+      "engine": "PlentyChess 8.0.0",
+      "revision": "50ad9f1b523063cbbbf599fe0547f42870fe2906",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/Yoshie2000/PlentyChess/tree/50ad9f1b523063cbbbf599fe0547f42870fe2906",
+      "source": "packages/plentychess-50ad9f1b5230.zip",
+      "size": 146000,
+      "sha256": "b2bcd095b8bb54d62062d5b67ff0e0a82478d37820d22d3ef95afd62f736637a",
+      "binaries": {
+        "libplentychess.so": "6cf0cfd9124a64d61c3a0d0cd1bdaab98411e88069053a32d2b44d3c90ff17c0"
+      }
+    },
+    {
+      "engine": "Alexandria 9.1.0",
+      "revision": "f49c4c2d081988ca36ac18378a42250f7601fcb0",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/PGG106/Alexandria/tree/f49c4c2d081988ca36ac18378a42250f7601fcb0",
+      "source": "packages/alexandria-f49c4c2d0819.zip",
+      "size": 108364,
+      "sha256": "0e07911e7b2dbd756be7e3c9699ec349ca257597f39a0bc7f0fd4e7ee2600dfa",
+      "binaries": {
+        "libalexandria.so": "5b227bd5a6d57871fb9969789ddf2a03311a8c3749eff87125f658876433c88a"
+      }
+    },
+    {
+      "engine": "Stormphrax 8.0.0",
+      "revision": "582965517ed2032d41a6b4cd6c2e66b1b934e2ad",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/Ciekce/Stormphrax/tree/582965517ed2032d41a6b4cd6c2e66b1b934e2ad",
+      "source": "packages/stormphrax-582965517ed2.zip",
+      "size": 698507,
+      "sha256": "681fb40142271f07ce1caf61bf9542ddede8bd6fe6b64a095de30b282fc76f30",
+      "binaries": {
+        "libstormphrax.so": "a5a8415c6858146eaf6212fa6d885b05ff4f2df49631dfc0afe619505bbf737b"
+      }
+    },
+    {
+      "engine": "Berserk 14",
+      "revision": "8ae895a6151695be4a50d4fb65b0c131659c513a",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/jhonnold/berserk/tree/8ae895a6151695be4a50d4fb65b0c131659c513a",
+      "source": "packages/berserk-8ae895a61516.zip",
+      "size": 125210,
+      "sha256": "7020bf4faa1b7076b6ac24c27667cc7a4023213f5a17318b5b36a3e044e2d7fe",
+      "binaries": {
+        "libberserk.so": "0d5aa3edce4f20ad10feece1639a4d285889f6e3c7a9333758a4ac134f05d40f"
+      }
+    },
+    {
+      "engine": "Caissa 2.0",
+      "revision": "bb725799e9b19ebdaa0d584f5433fc1c3019e349",
+      "license": "MIT",
+      "upstream": "https://github.com/Witek902/Caissa/tree/bb725799e9b19ebdaa0d584f5433fc1c3019e349",
+      "source": "packages/caissa-bb725799e9b1.zip",
+      "size": 629764,
+      "sha256": "eccacd57e998926e56687b7231b042f21f2c4578334db0948eb5f29118fb3728",
+      "binaries": {
+        "libcaissa.so": "1d82f179b237bfd5d912a06a9e1c68ab7104dc67c45c70145bbb224443aa58df"
+      }
+    },
+    {
+      "engine": "Halogen 16",
+      "revision": "fa6d24a5423a20b4530723cd0f6f76d4da0581d8",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/KierenP/Halogen/tree/fa6d24a5423a20b4530723cd0f6f76d4da0581d8",
+      "source": "packages/halogen-fa6d24a5423a.zip",
+      "size": 2132697,
+      "sha256": "83cbad74476a02cc59021a4fd7932ee09773d46abcf479a61d911ae5ca84f461",
+      "binaries": {
+        "libhalogen.so": "25f57f6c9094ce716ab4507df7569ee293145133122f454d383d03733fd6894f"
+      }
+    },
+    {
+      "engine": "Clover 9.1",
+      "revision": "e647926a8f23b6b93f7f27c01cb6f686909ec482",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/lucametehau/CloverEngine/tree/e647926a8f23b6b93f7f27c01cb6f686909ec482",
+      "source": "packages/clover-e647926a8f23.zip",
+      "size": 123856,
+      "sha256": "8af961668c7b89cfbf94198cb2c059688143a21471283bfbafde9fac7f1fbece",
+      "binaries": {
+        "libclover.so": "db1124a600b8bfcc7a9fdbaf74e4eee6de3ccb6fc594e8579600204ba0906b42"
+      }
+    },
+    {
+      "engine": "RubiChess 20240817",
+      "revision": "3e56589fea1ab3a9e06796290cbd1e9f805bfc1b",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/Matthies/RubiChess/tree/3e56589fea1ab3a9e06796290cbd1e9f805bfc1b",
+      "source": "packages/rubichess-3e56589fea1a.zip",
+      "size": 589074,
+      "sha256": "be5e79ad5c867438b658700f9be68968313e7abf47c8f9e50ab64401c32030d6",
+      "binaries": {
+        "librubichess.so": "d3833ae89b8a47d7f304f51ad5b6edd351c587eabbc00ed27514b2746a3616b9"
+      }
+    },
+    {
+      "engine": "Koivisto 9.0",
+      "revision": "2895237d7a4ff267752fb19852ce9868bdccb753",
+      "license": "GPL-3.0",
+      "upstream": "https://github.com/Luecx/Koivisto/tree/2895237d7a4ff267752fb19852ce9868bdccb753",
+      "source": "packages/koivisto-2895237d7a4f.zip",
+      "size": 498196,
+      "sha256": "9a2615bc5078c1d935f1555db8b3195373c19b9a7ee27a4e78c0767d153e722a",
+      "binaries": {
+        "libkoivisto.so": "7b2f3fcbb0b6774c1195580d6aea3a6ea07cef0f65dbdd3af2955f8c88ee029c"
+      }
+    }
+  ]
+}
