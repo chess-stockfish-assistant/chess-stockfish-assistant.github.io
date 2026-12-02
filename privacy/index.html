@@ -13,7 +13,7 @@
 </head>
 <body>
     <h1>Chess Assistant — Privacy Policy</h1>
-    <p><strong>Last updated: November 26, 2026</strong></p>
+    <p><strong>Last updated: December 2, 2026</strong></p>
 
     <h2>Overview</h2>
     <p>Chess Assistant is a chess and checkers study and analysis app for Android, listed on Google Play as Chess Stockfish Assistant.</p>
@@ -25,20 +25,25 @@
     <ul>
         <li>Free-tier usage information, such as a one-way hash of the app's Android identifier, an installation identifier, the number of analyses used, and the app version</li>
         <li>Usage and diagnostic statistics, such as app events, screens and options used, permission responses, purchase and subscription status, session information, app version, Android version, device model, language, and country</li>
+        <li>Approximate location, estimated by our server from the IP address of each usage statistics submission: country, state or region, city, and a point rounded to a grid of about 50 km. The IP address is used only for this estimate and is not stored: only the resulting approximate place is kept, with the usage statistics. The app does not ask for or read your device location, and no GPS or Android location permission is involved. The estimate can be wrong, for example on mobile networks or VPNs</li>
         <li>Whether supported chess or checkers apps are installed, to help decide which apps to support. If you pick an app in "Other app", its package name (for example, <code>pinned:com.example.app</code>) is part of the usage events we receive</li>
         <li>If you join the Daily challenge ranking: the nickname you choose (3 to 20 letters, digits, spaces, dots, underscores or hyphens), your solving time, and the moves you made in the day's puzzle (checked by the server when the result arrives, not stored). The nickname and time are stored with the pseudonymous device identifier so that one device has one line per day. The nickname and time are shown publicly in the ranking, so do not use your real name or anything you want to keep private. You can choose another nickname, or ask us to remove yours, by e-mail</li>
         <li>Technical diagnostic reports, and a small image of the board area when a board cannot be read, and one sample of a board that was read successfully per session, to improve reading. Board images are on by default and can be turned off in the app's settings</li>
+        <li>Shared board calibration: the package name of the chess app on screen, the two colors of its squares, and, for each piece type of the board you confirmed, a small 32 by 32 pixel cut-out of the piece's own drawing, together with its name. Never a screenshot or a whole square. It follows the same switch as board images and the same notice</li>
         <li>Purchase verification information, including the Google Play purchase token, when you buy or restore Premium</li>
         <li>If you send a developer chat message, the text you enter, the e-mail address of the Google account on this device when you allow access, your greeting name, your device region and language, device model, Android version and app version. A random chat identifier connects messages from the same installation.</li>
         <li>If you grant Android permission to access accounts and have a Google address available or select one in the account picker, the app sends that e-mail address when it opens or after you grant access. It is stored with the app’s pseudonymous device identifier so the developer can identify your support request, check a trial or verify a purchase. You can use the app and send a chat message without providing an address.</li>
     </ul>
+    <p><strong>Support chat attachments and reply checks.</strong> In the support chat you can attach images, PDF files and text files to a message. Attachments you send are stored on our server for up to 90 days after the last message in the conversation and are deleted afterwards. Only the developer and you can see them; they are not shared for advertising. Photos are reduced and stripped of location data on your device before sending; PDF and text files are sent as they are, so do not attach anything you want to keep private. Files that you upload but do not send in a message are deleted from the server after a few hours. If you have used the support chat, the app also checks for the developer's replies in the background about every 15 minutes, so it can notify you of a new reply. The check asks our server whether there is a new reply, using the same chat identifier, and does not run if you have never used the chat. You can turn the notifications off in Android's notification settings.</p>
     <p>The app also downloads, on your device and directly from Google Play, the public page of a supported app that is not installed (for example, to show its icon in the app list). This request goes from your device to Google, not to our server, and Google handles it under its own privacy practices.</p>
     <p>Usage and diagnostic records use a pseudonymous device identifier. The account e-mail, when you allow access, is stored with that identifier. The greeting name and chat profile are stored with the separate support conversation. The ranking nickname is stored with the Daily challenge result.</p>
+    <p><strong>Shared board calibration.</strong> To recognize the pieces of a chess app faster and with fewer mistakes, the app may send the calibration your device learned for that app: the package name of the chess app (for example, <code>com.example.chess</code>), the two colors of the board squares and, for each piece type, a small cut-out of the piece itself (32 by 32 pixels, only the drawing of the piece, with no text and no screen background) with its name, as you confirmed it (by tapping the piece or by accepting the app's reading of the board). When you tap to confirm or correct a calibration made by other people, the app also sends that one answer ("match" or "miss") for the piece it asked about. No screenshot is sent in this process. With a calibration, the server keeps only a short, irreversible code made from the pseudonymous device identifier: not the IP address and not the identifier itself. The server keeps the calibrations of several devices and counts how many devices confirmed each one, so that other users of the same chess app receive a ready calibration, and your device may ask you to confirm it by tapping a piece. This only happens if you accepted the notice and left the board images option on; you can turn it off at any time in the app's settings, and the app then neither sends nor asks for shared calibrations.</p>
     <p>We do not collect advertising data and do not track you across other apps or websites.</p>
 
     <h2>How We Use Information</h2>
     <p>We use this information to provide free features and trials, verify purchases, prevent abuse, diagnose technical problems, and improve the app.</p>
     <p>We do not sell your information or use it for advertising.</p>
+    <p>The approximate location is used only for usage statistics by region, such as which countries and cities the app is used in. It is not used for advertising or to identify you.</p>
 
     <h2>Permissions</h2>
     <p>Some features require Android permissions. You choose whether to enable them and can turn them off at any time in Android settings. Disabling a permission may prevent related features from working.</p>
@@ -47,13 +52,16 @@
     <h2>Sharing</h2>
     <p>The developer can read and answer your private support conversation. Our server sends the message text and translation languages to Google Translate to translate messages into Portuguese and replies into your language. The server uses Google Cloud Translation when configured. Otherwise it uses the public Google Translate endpoint and, if the request fails, MyMemory. The greeting name, account e-mail and device details stay on our server as chat profile fields. Information you type in a message is part of the text sent for translation. The chat shows the developer’s availability and last online time.</p>
     <p>We do not sell or share your information for advertising. Payments and purchase verification are handled through Google Play, and Google processes information under its own privacy practices. Our server is operated by the developer.</p>
+    <p>Approximate location is estimated with the DB-IP IP to City Lite database, <a href="https://db-ip.com">IP Geolocation by DB-IP</a>, licensed under CC BY 4.0. The lookup runs on our own server; your IP address is not sent to DB-IP or anyone else.</p>
 
     <h2>Retention</h2>
     <ul>
         <li>Developer chat messages, translations and chat profile details are erased after 90 days without a new message in the conversation.</li>
-        <li>Usage and diagnostic statistics: up to 90 days</li>
+        <li>Files attached in the support chat (images, PDF, text): up to 90 days after the last message in the conversation, then deleted. An uploaded file that is never sent in a message is deleted after a few hours</li>
+        <li>Usage and diagnostic statistics, including the approximate location sent with them: up to 90 days</li>
         <li>Diagnostic reports: up to 14 days</li>
         <li>Board images: up to 30 days</li>
+        <li>Shared board calibration: the calibration records and their confirmation counts are erased after 400 days without a new send or confirmation. You can ask for your device's records to be deleted sooner (see Data Deletion)</li>
         <li>Free-tier counter records: 30 days after the last activity</li>
         <li>Account e-mail: kept with the device record and erased with it, 30 days after the device last uses the app, or sooner if you ask for deletion. It is not copied into the limited anti-abuse record described below</li>
         <li>A limited anti-abuse record, such as a one-way device hash and dates (no e-mail), for up to 400 days</li>
