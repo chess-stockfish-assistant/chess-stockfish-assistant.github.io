@@ -13,10 +13,10 @@
 </head>
 <body>
     <h1>Chess Assistant — Privacy Policy</h1>
-    <p><strong>Last updated: December 2, 2026</strong></p>
+    <p><strong>Last updated: December 12, 2026</strong></p>
 
     <h2>Overview</h2>
-    <p>Chess Assistant is a chess and checkers study and analysis app for Android, listed on Google Play as Chess Stockfish Assistant.</p>
+    <p>Chess Assistant is a chess and checkers study and analysis app for Android, listed on Google Play as Chess &amp; Checkers Assistant.</p>
     <p>Analysis is performed on your device. You can use the app without an account. You can type a greeting name or select a contact using Android’s contact picker, which reads the selected contact’s display name. The greeting name is stored on your device and is sent to the developer when you send a support chat message. The separate nickname you choose for the Daily challenge is sent with your result and appears in the public ranking.</p>
     <p>This policy explains what information may leave your device, how it is used, and the choices available to you.</p>
 
@@ -34,11 +34,19 @@
         <li>If you send a developer chat message, the text you enter, the e-mail address of the Google account on this device when you allow access, your greeting name, your device region and language, device model, Android version and app version. A random chat identifier connects messages from the same installation.</li>
         <li>If you tap Allow on the app's e-mail notice and then choose a Google account in Android's account picker (when the device has a single Google account, Android may return it without showing the list), the app sends that e-mail address right after the choice and when it opens. Earlier versions of the app also asked for Android's permission to access accounts for the same purpose. It is stored with the app’s pseudonymous device identifier so the developer can identify your support request, check a trial or verify a purchase. You can use the app and send a chat message without providing an address.</li>
     </ul>
-    <p><strong>Support chat attachments and reply checks.</strong> In the support chat you can attach images, PDF files and text files to a message. Attachments you send are stored on our server for up to 90 days after the last message in the conversation and are deleted afterwards. Only the developer and you can see them; they are not shared for advertising. Photos are reduced and stripped of location data on your device before sending; PDF and text files are sent as they are, so do not attach anything you want to keep private. Files that you upload but do not send in a message are deleted from the server after a few hours. If you have used the support chat, the app also checks for the developer's replies in the background about every 15 minutes, so it can notify you of a new reply. The check asks our server whether there is a new reply, using the same chat identifier, and does not run if you have never used the chat. You can turn the notifications off in Android's notification settings.</p>
+    <p><strong>Support chat attachments and reply checks.</strong> In the support chat you can attach images, PDF files, text files and voice messages to a message. A voice message is recorded only when you start a recording in the chat, for up to 2 minutes; the app asks for Android's microphone permission the first time, and the microphone is not used anywhere else in the app. Attachments you send are stored on our server for up to 90 days after the last message in the conversation and are deleted afterwards. Only the developer and you can see them; they are not shared for advertising. Photos are reduced and stripped of location data on your device before sending; PDF and text files are sent as they are, so do not attach anything you want to keep private. Files that you upload but do not send in a message are deleted from the server after a few hours. If you have used the support chat, the app also checks for the developer's replies in the background about every 15 minutes, so it can notify you of a new reply. The check asks our server whether there is a new reply, using the same chat identifier, and does not run if you have never used the chat. You can turn the notifications off in Android's notification settings.</p>
     <p>The app also downloads, on your device and directly from Google Play, the public page of a supported app that is not installed (for example, to show its icon in the app list). This request goes from your device to Google, not to our server, and Google handles it under its own privacy practices.</p>
     <p>Usage and diagnostic records use a pseudonymous device identifier. The account e-mail, when you allow access, is stored with that identifier. The greeting name and chat profile are stored with the separate support conversation. The ranking nickname is stored with the Daily challenge result.</p>
     <p><strong>Shared board calibration.</strong> To recognize the pieces of a chess app faster and with fewer mistakes, the app may send the calibration your device learned for that app: the package name of the chess app (for example, <code>com.example.chess</code>), the two colors of the board squares and, for each piece type, a small cut-out of the piece itself (32 by 32 pixels, only the drawing of the piece, with no text and no screen background) with its name, as you confirmed it (by tapping the piece or by accepting the app's reading of the board). When you tap to confirm or correct a calibration made by other people, the app also sends that one answer ("match" or "miss") for the piece it asked about. No screenshot is sent in this process. With a calibration, the server keeps only a short, irreversible code made from the pseudonymous device identifier: not the IP address and not the identifier itself. The server keeps the calibrations of several devices and counts how many devices confirmed each one, so that other users of the same chess app receive a ready calibration, and your device may ask you to confirm it by tapping a piece. This only happens if you accepted the notice and left the board images option on; you can turn it off at any time in the app's settings, and the app then neither sends nor asks for shared calibrations.</p>
     <p>We do not collect advertising data and do not track you across other apps or websites.</p>
+
+    <h2>Board Recognition (Accessibility Service)</h2>
+    <p>Chess Assistant uses Android's Accessibility Service only if you turn it on in Android settings. Its purpose is board recognition: identifying the chess or checkers position shown by the game app you choose, from the list in the app or one you pick yourself in "Other app".</p>
+    <p>To rebuild the position, the service reads that app's screen and uses the elements related to the game: piece positions, board squares and their descriptions, moves and move numbers, clocks, the side to move and the board's orientation. When an app draws the board as a picture, the service takes a screenshot while that app is on screen (Android 11 or later), reads the board from it on your device and discards it.</p>
+    <p>This information is processed on your device to show the analysis over the board. It does not leave your device, except for the diagnostic reports, board images and shared board calibration described in "Information We Collect", under the notice and the switch described there.</p>
+    <p>The service is not used to collect passwords, private messages, contacts or payment information. Android delivers to it only the events of the apps above.</p>
+    <p>If you turn on the optional automatic move, the service also plays the suggested move on the board with a tap or drag. This does not collect any information.</p>
+    <p>You can turn the service off at any time in Android settings. Training, exercises, challenges, the game library and game reports work without it.</p>
 
     <h2>How We Use Information</h2>
     <p>We use this information to provide free features and trials, verify purchases, prevent abuse, diagnose technical problems, and improve the app.</p>
@@ -47,17 +55,23 @@
 
     <h2>Permissions</h2>
     <p>Some features require Android permissions. You choose whether to enable them and can turn them off at any time in Android settings. Disabling a permission may prevent related features from working.</p>
+    <ul>
+        <li>Accessibility Service: board recognition, described above</li>
+        <li>Display over other apps: to draw the analysis over the board</li>
+        <li>Notifications: the analysis service's notice, replies in the support chat, and the app's own reminders and notices (such as play reminders or the end of a Premium trial)</li>
+        <li>Microphone: only to record a voice message in the support chat</li>
+    </ul>
     <p>The app may ask Android to exclude it from battery optimization (the REQUEST_IGNORE_BATTERY_OPTIMIZATIONS permission), so the screen reading that keeps the overlay up to date is not stopped while another app is in front. This is a request you can refuse or revert in Android settings; it does not send any information to us.</p>
 
     <h2>Sharing</h2>
     <p>The developer can read and answer your private support conversation. Our server sends the message text and translation languages to Google Translate to translate messages into Portuguese and replies into your language. The server uses Google Cloud Translation when configured. Otherwise it uses the public Google Translate endpoint and, if the request fails, MyMemory. The greeting name, account e-mail and device details stay on our server as chat profile fields. Information you type in a message is part of the text sent for translation. The chat shows the developer’s availability and last online time.</p>
-    <p>We do not sell or share your information for advertising. Payments and purchase verification are handled through Google Play, and Google processes information under its own privacy practices. Our server is operated by the developer.</p>
+    <p>We do not sell or share your information for advertising. Payments and purchase verification are handled through Google Play, and Google processes information under its own privacy practices. Where Google Play cannot charge (currently Russia), Premium is paid by card on a checkout page hosted by Stripe. What you type on that page stays with Stripe, which processes it under its own privacy policy. To link the subscription to your device, our server sends Stripe the pseudonymous device identifier and the country, and keeps only the subscription's identifiers, status and renewal date. Our server is operated by the developer.</p>
     <p>Approximate location is estimated with the DB-IP IP to City Lite database, <a href="https://db-ip.com">IP Geolocation by DB-IP</a>, licensed under CC BY 4.0. The lookup runs on our own server; your IP address is not sent to DB-IP or anyone else.</p>
 
     <h2>Retention</h2>
     <ul>
         <li>Developer chat messages, translations and chat profile details are erased after 90 days without a new message in the conversation.</li>
-        <li>Files attached in the support chat (images, PDF, text): up to 90 days after the last message in the conversation, then deleted. An uploaded file that is never sent in a message is deleted after a few hours</li>
+        <li>Files attached in the support chat (images, PDF, text, voice messages): up to 90 days after the last message in the conversation, then deleted. An uploaded file that is never sent in a message is deleted after a few hours</li>
         <li>Usage and diagnostic statistics, including the approximate location sent with them: up to 90 days</li>
         <li>Diagnostic reports: up to 14 days</li>
         <li>Board images: up to 30 days</li>
